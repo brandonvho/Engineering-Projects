@@ -126,6 +126,12 @@ mkdir Notes 2>nul
     echo ---
 ) > Notes\engineering_log.md
 
+REM Placeholder files so Git tracks the empty folders
+type nul > CAD\fusion360_files\.gitkeep
+type nul > CAD\exported_STL\.gitkeep
+type nul > Images\.gitkeep
+if "%USE_ARDUINO%"=="1" type nul > Electronics\.gitkeep
+
 cd ..
 
 echo.
@@ -146,7 +152,7 @@ if "%USE_ARDUINO%"=="1" (
     echo   - Notes\
 )
 echo.
-echo Note: Git doesn't track empty folders. Each folder shows up on GitHub
-echo once it has a file in it.
+echo Note: Empty folders contain a .gitkeep placeholder so Git tracks them.
+echo You can delete a .gitkeep once its folder has real files in it.
 echo.
 pause
