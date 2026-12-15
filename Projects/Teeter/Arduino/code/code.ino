@@ -56,7 +56,7 @@
 // ====================================================================
 //  SECTION 1 - MEASURE THESE ON THE ROBOT
 // ====================================================================
-const float WHEEL_DIAMETER_M = 0.080;   // wheel diameter in metres (80 mm) - measure the printed wheel
+const float WHEEL_DIAMETER_M = 0.060;   // wheel diameter in metres (80 mm) - measure the printed wheel
 const float STEPS_PER_REV    = 200.0;   // full steps per revolution (1.8 deg motor = 200)
 const float MICROSTEPS       = 8.0;     // must match the MS1/MS2/MS3 wiring (1/8 as wired above)
 
